@@ -1,0 +1,24 @@
+#get the number
+num = input("Enter the number: ")
+#assign sum and count
+sum1 = 0
+count = 1
+#create for loop
+for i in num:
+    sum1 += int(i)**2
+#create while loop
+while sum1 > 1:
+    sum2 = sum1
+    sum1 = 0
+
+    for i in str(sum2):
+        sum1 += int(i)**2
+
+        count += 1
+        if count >= 50:
+            break
+#check if number is happy or not then print it
+if sum1 == 1:
+    print(f"The number {num} is finally happy in attempt: {count}")
+else:
+    print(f"The number {num} is not happy in attempt: {count}")

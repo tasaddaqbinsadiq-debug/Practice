@@ -1,0 +1,23 @@
+# Get sentence and word
+sen = input('Enter sentence: ')
+char = input('Enter char: ')
+
+# Iniatialize count and occurance
+count = 0
+occurance = 0
+
+# Use loop to find occurances and print first occurance
+while(count < len(sen)):
+    if char == sen[count]:
+        occurance += 1
+        last_occurance = count
+        if occurance == 1:
+            print("First Occurance: ", count)
+        
+    count += 1
+
+# Print last occurance
+if occurance > 0:
+    print('last occurance', last_occurance)
+else:
+    print('No occurance found')

@@ -1,0 +1,52 @@
+# Gets roman numeral from the user
+n = input('Enter a ROMAN numeral: ')
+
+# Initialize Decimal
+decimal = 0
+
+# Start loop and give values for roman numerals
+for i in range(len(n)):
+    if n[i] == 'M':
+        decimal += 1000
+    elif n[i] == 'D':
+        decimal += 500
+    elif n[i] == 'C':
+        decimal += 100
+    elif n[i] == 'L':
+        decimal += 50
+    elif n[i] == 'X':
+        decimal += 10
+    elif n[i] == 'V':
+        decimal += 5
+    elif n[i] == 'I':
+        decimal += 1
+    else:
+        print('Invalid numeral')
+        break
+
+# Print Decimal Value
+print('Decimal Value:', decimal)
+    
+    
+  #dictionary method  
+    
+# Gets roman numeral from the user
+n = input('Enter a ROMAN numeral: ')
+
+# Initialize Decimal
+decimal = 0 
+
+#Initialize Key
+Set = {'M':1000, 'D': 500,
+       'C': 100, 'L': 50,
+       'X': 10, 'V': 5,
+       'I': 1}
+
+# Start loop and give values for roman numerals
+for i in range(len(n)):
+    for key in Set:
+        if key == n[i]:
+            decimal += Set[key]
+
+# Print Decimal Value
+print('Decimal Value:', decimal)

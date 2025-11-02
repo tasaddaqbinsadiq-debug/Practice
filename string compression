@@ -1,0 +1,18 @@
+ # Get the string from user
+string = input("Enter the string: ")
+
+#Indicate count and list
+last = string[0]
+count = 0
+
+#Create loop 
+for ch in string:
+    if ch == last:
+        count += 1
+    else:
+        print(last + str(count), end="")
+        last = ch
+        count = 1
+#Print the string
+print(last + str(count), end="")
+
