@@ -40,7 +40,9 @@ for i in range(1, 11):
 print("\n\n=== 5️⃣ Count digits in a number ===")
 num = int(input("Enter a number: "))
 count = 0
-temp = num
+temp = abs(num)
+if temp == 0:
+    count = 1
 while temp > 0:
     count += 1
     temp //= 10
@@ -128,7 +130,7 @@ for i in range(1, 6):
 print("\n=== 1️⃣4️⃣ Sum of digits of a number ===")
 num = int(input("Enter a number: "))
 sum_digits = 0
-temp = num
+temp = abs(num)
 while temp > 0:
     sum_digits += temp % 10
     temp //= 10
@@ -149,10 +151,13 @@ for i in range(n):
 # -------------------------------------------
 print("\n\n=== 1️⃣6️⃣ Factorial of a number ===")
 num = int(input("Enter a number: "))
-fact = 1
-for i in range(1, num + 1):
-    fact *= i
-print(f"Factorial of {num} is {fact}")
+if num < 0:
+    print("Factorial needs a non-negative integer.")
+else:
+    fact = 1
+    for i in range(1, num + 1):
+        fact *= i
+    print(f"Factorial of {num} is {fact}")
 
 # -------------------------------------------
 # 1️⃣7️⃣ Check if a number is prime

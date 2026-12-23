@@ -13,6 +13,9 @@ elif op_no == 1:
 elif op_no == 2:
     print('Multiplication is:',a*b)
 elif op_no == 3:
-    print('Division is:',a/b)
+    if b == 0:
+        print('Cannot divide by zero.')
+    else:
+        print('Division is:', a / b)
 else:
     print('Invalid Operation')

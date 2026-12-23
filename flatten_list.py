@@ -11,4 +11,3 @@ for i in c_list:
 
 # Print list
 print(n_list)
-    

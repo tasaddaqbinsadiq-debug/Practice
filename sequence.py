@@ -1,15 +1,18 @@
-#check the arithmetic mean
+from math import isclose
+
+
+# Check for an arithmetic sequence
 def check_arithmetic(sequence):
     if len(sequence) < 2:
         return False
     #check common difference
     common_difference = sequence[1] - sequence[0]
     for i in range(1, len(sequence) - 1):
-        if sequence[i + 1] - sequence[i] != common_difference:
+        if not isclose(sequence[i + 1] - sequence[i], common_difference, abs_tol=1e-12):
             return False
     return True
 
-#check geometric mean
+# Check for a geometric sequence
 def check_geometric(sequence):
     if len(sequence) < 2:
         return False
@@ -23,7 +26,7 @@ def check_geometric(sequence):
         if sequence[i] == 0:
             if sequence[i + 1] != 0:
                 return False
-        elif abs((sequence[i + 1] / sequence[i]) - common_ratio) > 1e-9:
+        elif not isclose(sequence[i + 1] / sequence[i], common_ratio, abs_tol=1e-12):
             return False
     return True
 

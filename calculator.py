@@ -6,7 +6,10 @@ num_2 = int(input('Enter the second number: '))
 Sum = num_1 + num_2
 Diff = num_1 - num_2
 Prod = num_1 * num_2
-Div = num_1 / num_2
+if num_2 == 0:
+    Div = 'Cannot divide by zero.'
+else:
+    Div = num_1 / num_2
 
 
 # Get Squares

@@ -108,4 +108,3 @@ print("Numbers entered:", user_numbers)
 print("Largest number:", largest)
 print("Smallest number:", smallest)
 print("Average:", average)
-

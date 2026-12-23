@@ -10,22 +10,20 @@ power = 1
 Arm = 0
 
 # Get Power
-while(count1 > 10):
+while count1 >= 10:
     power += 1
     count1 = count1 // 10
 
 # Equate Armstrong number
-while(count2 > 10):
+while count2 > 0:
     digit = count2 % 10
-    Arm = Arm + (digit ** power) 
+    Arm = Arm + (digit ** power)
     count2 = count2 // 10
 
-Arm = Arm + (count2 ** power)
-
 # Print Output
-if Arm == num:
+if num < 0:
+    print("Enter a non-negative integer.")
+elif Arm == num:
     print("It is an Armstrong number.")
 else:
     print("It is not an Armstrong number.")
-
-    

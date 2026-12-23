@@ -7,7 +7,7 @@ n_sum = 0
 
 #Get input and equate
 while(True):
-    num = int(input('Enter a number: '))
+    num = int(input('Enter a number (0 to stop): '))
 
     if (num > 0):
         p_count += 1
@@ -26,4 +26,3 @@ print('Positive numbers: ', p_count)
 print('Negative numbers: ', n_count)
 print('Positive sum: ', p_sum)
 print('Negative sum:', n_sum)
-        

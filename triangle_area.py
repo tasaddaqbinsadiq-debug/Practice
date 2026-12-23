@@ -3,7 +3,11 @@ a = int(input('Enter side a: '))
 b = int(input('Enter side b: '))
 c = int(input('Enter side c: '))
 
-# Calculate 's'.
+if a + b <= c or b + c <= a or a + c <= b:
+    print("These sides cannot form a triangle.")
+    raise SystemExit
+
+# Calculate the semiperimeter.
 s = (a + b + c) / 2
 
 # Calculate 'Area'

@@ -1,4 +1,4 @@
-# Get temperature and humitdity
+# Get temperature and humidity
 temp = int(input('Enter Temperature:'))
 hum = int(input('Enter Humidity:'))
 

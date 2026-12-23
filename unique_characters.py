@@ -1,7 +1,7 @@
-# Get the string form the user
+# Get the string from the user
 sen = input('Enter the string: ')
 
-# Initialize empty list for addition 
+# Initialize empty list for addition
 letters = []
 
 # Check for repetition and print accordingly
@@ -12,9 +12,8 @@ for i in sen:
             flag = True
             break
 
-    if flag == False:
+    if not flag:
         letters.append(i)
 
 # Print list
 print(letters)
-        

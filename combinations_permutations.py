@@ -3,7 +3,7 @@ n = int(input("Enter the value of n: "))
 r = int(input("Enter the value of r: "))
 
 # Check for invalid Input
-if r > n:
+if n < 0 or r < 0 or r > n:
     print('Invalid Input')
 
 else:
@@ -16,7 +16,7 @@ else:
     for i in range(n):
         n_fac *= (i+1)
 
-    # Gets r! 
+    # Gets r!
     for i in range(r):
         r_fac *= (i+1)
 
@@ -25,11 +25,10 @@ else:
         nr_fac *= (i+1)
 
     # Calculates Combinations and permutations
-    comb = n_fac/(r_fac * nr_fac)
+    comb = n_fac // (r_fac * nr_fac)
 
-    perm = n_fac / nr_fac
+    perm = n_fac // nr_fac
 
     # Prints Combinations and Permutations
     print('Combinations: ', comb)
     print('Permutations: ', perm)
-

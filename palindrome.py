@@ -1,10 +1,9 @@
-
 # Run loop to get string infinitely
 while True:
-    
+
     # Gets String from the user
-    string = input('Enter String:')
-    
+    string = input('Enter a string (No or Quit to stop): ')
+
     # Checks if user gives "No" or "Quit" (break if yes)
     if string == 'No' or string == 'Quit':
         break

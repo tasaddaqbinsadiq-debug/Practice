@@ -20,5 +20,3 @@ for i in range(len(values)):
 
 # Prints list
 print(values)
-    
-    

@@ -55,8 +55,11 @@ print("Original list:", nums)
 index1 = int(input("Enter first index (0–3): "))
 index2 = int(input("Enter second index (0–3): "))
 
-nums[index1], nums[index2] = nums[index2], nums[index1]
-print("After swapping:", nums)
+if 0 <= index1 < len(nums) and 0 <= index2 < len(nums):
+    nums[index1], nums[index2] = nums[index2], nums[index1]
+    print("After swapping:", nums)
+else:
+    print("Choose indexes from 0 to 3.")
 
 
 # -------------------------------------------

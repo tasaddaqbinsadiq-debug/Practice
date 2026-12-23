@@ -12,5 +12,5 @@ print("Year        Amount on Deposit")
 # Calculates and prints interest deposit amount with interest per year
 while(n < 11):
    a  = p * (1 + r)**n
-   print(f" {n}            {a}")
+   print(f"{n:>4} {a:>24.2f}")
    n += 1

@@ -5,7 +5,9 @@ item_type = int(input('Enter Item type number(Dozen Eggs(0), Bread(1), Butter(2)
 quantity = int(input('Enter Item  quantity:'))
 
 # Check item type and print payment accordingly
-if item_type == 0:
+if quantity < 0:
+    print('Invalid quantity')
+elif item_type == 0:
     print('Payment:', quantity * 300)
 elif item_type == 1:
     print('Payment:', quantity * 200)

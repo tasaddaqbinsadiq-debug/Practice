@@ -1,7 +1,7 @@
 #Get battery percentage from user
 battery_percent = int(input("Enter the battery percentage: "))
 
-#verify and check battery percentage 
+#verify and check battery percentage
 if battery_percent < 0 or battery_percent > 100:
     print("Invalid battery percentage. Please enter a value between 0 and 100.")
 
